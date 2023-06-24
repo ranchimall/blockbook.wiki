@@ -80,5 +80,5 @@ Once flo blockbook service is started, the blocks will start building in **Rocks
 
 9. The blockbook will be hosted in the following localhost port
 ```
-https://stevejobs.ranchimall.net:9166/
+https://localhost:9166/
 ```
