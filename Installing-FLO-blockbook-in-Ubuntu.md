@@ -38,7 +38,7 @@ cd build/
 ```
 
 ## Installing blockbook
-You can either build the files from scratch using the above section, or download pre-built files from [releases](https://github.com/ranchimall/blockbook/releases)
+You can either build the files from scratch using the steps given above or download pre-built files from [releases](https://github.com/ranchimall/blockbook/releases)
 
 5. Install flo backend service
 ```
