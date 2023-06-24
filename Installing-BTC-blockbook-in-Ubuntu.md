@@ -79,5 +79,5 @@ Once bitcoin blockbook service is started, the blocks will start building in **R
 
 9. The blockbook will be hosted in the following localhost port
 ```
-https://stevejobs.ranchimall.net:9166/
+https://stevejobs.ranchimall.net:9130/
 ```
