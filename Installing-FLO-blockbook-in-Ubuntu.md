@@ -11,6 +11,8 @@ Install docker using the [guides](https://docs.docker.com/desktop/install/linux-
 - [Debian](https://docs.docker.com/desktop/install/debian/)
 
 ## Building the files
+You can either build the files from scratch using the following steps 
+(or) download pre-built files from [releases](https://github.com/ranchimall/blockbook/releases) and skip to [Install](#installing-blockbook)
 
 1. Clone blockbook git
 ```
@@ -38,7 +40,7 @@ cd build/
 ```
 
 ## Installing blockbook
-You can either build the files from scratch using the steps given above or download pre-built files from [releases](https://github.com/ranchimall/blockbook/releases)
+You can either build the files from scratch using the steps given [above](#building-the-files) or download pre-built files from [releases](https://github.com/ranchimall/blockbook/releases)
 
 5. Install flo backend service
 ```
