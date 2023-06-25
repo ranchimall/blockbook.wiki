@@ -8,7 +8,7 @@ Blockbook Data directory (RocksDB): `/opt/coins/data/flo/blockbook/`
 
 ## Adding floData in tx UI
 
-File to edit `tx.html`
+File to edit `static/templates/tx.html`
 
 Add a row in existing table with element `id="flodata"`
 ```
