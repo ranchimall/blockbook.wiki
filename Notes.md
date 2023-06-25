@@ -1,3 +1,5 @@
 # FLO - Ubuntu
 
-installation directory: /opt/coins/blockbook/flo
+installation directory:
+1. `/opt/coins/blockbook/flo`
+2. `/opt/coins/blockbook/flo`
