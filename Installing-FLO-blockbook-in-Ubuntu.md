@@ -37,6 +37,11 @@ make all-flo
 ```
 Note: This step might take a few hours
 
+**Note:** For development/debugging purpose, using `deb` instead of `all` will build the files faster (~15mins), but not recommended for production purpose.
+```
+make deb-flo
+```
+
 4. The files are built in `blockbook/build` directory
 ```
 cd build/
