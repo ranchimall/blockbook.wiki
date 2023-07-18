@@ -19,7 +19,7 @@ You can either build the files from scratch using the following steps
 
 1. Clone blockbook git
 ```
-git clone https://github.com/trezor/blockbook
+git clone https://github.com/ranchimall/blockbook
 ```
 (OR) Note: Can use RanchiMall's repository if needed
 ```
