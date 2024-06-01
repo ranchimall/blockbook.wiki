@@ -5,6 +5,11 @@ To install FLO blockbook, you will need Ubuntu 18 LTS or higher.
 Tested Ubuntu versions:
 - [X] `Ubuntu 18.04.6 LTS`
 
+Todo
+
+- Mention the location of systemd files
+- Mention the command for testnet build
+
 ## Prerequisite
 
 ### 1. Docker
